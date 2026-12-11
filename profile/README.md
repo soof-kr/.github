@@ -12,7 +12,7 @@ soof(스프)는 몇 가지 질문으로 내 투자 성향을 다섯 가지 '스�
 
 *soof finds your investing style with a short quiz and shows stocks and research that fit it.*
 
-| | |
+| 기능 | 내용 |
 |---|---|
 | 🥣 **스프 유형** | 안정형 · 공격형 · 분석형 · 흐름형 · 균형형 |
 | 📈 **종목** | 시세와 차트, 테마, 공시·재무 |
